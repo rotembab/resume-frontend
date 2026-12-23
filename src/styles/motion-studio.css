@@ -1,6 +1,11 @@
 /* 3D introduction, kinetic type, spotlight surfaces and scroll reveals. */
 
 /* ---------- Introduction ---------- */
+/* The glow reaches past the content; clip it so the page can't scroll sideways.
+   Not `hidden`, which would unpin the sticky sections. */
+.portfolio-home {
+  overflow-x: clip;
+}
 .identity-hero {
   position: relative;
   display: grid;
