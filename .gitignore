@@ -24,6 +24,7 @@ dist-ssr
 *.sw?
 
 .env
+.claude/settings.local.json
 
 # Private resume PDF — never commit
 /private/
